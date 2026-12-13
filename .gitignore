@@ -1,0 +1,50 @@
+# 环境变量和 API Key
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+.playwright-mcp/
+
+# 临时文件
+*.tmp
+*.temp
+2026-*.txt
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Skill evaluation outputs (test/eval workspace)
+**/workspace/
+**/skill-workspace/
+**/*-workspace/
+*.skill-workspace/
+
+# Skill creator outputs
+trigger_eval_review.html
+trigger_eval_set.json
+benchmark*.json
+benchmark*.md
+
+# Claude Code project-level skills must be tracked (the global gitignore ignores .claude/)
+!.claude/
+**/.claude/settings.local.json
