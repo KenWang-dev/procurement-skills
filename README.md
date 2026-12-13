@@ -96,13 +96,33 @@ claude
 procurement-skills/
 ├── .claude/
 │   └── skills/
-│       ├── _shared/              # 跨 Skill 共用协议（上下文桥接 / 输入协议 / 输出协议）
-│       ├── target-research/      # c0 综合门诊
-│       ├── company-research/     # c3 公司研究（示例结构：SKILL.md + references/）
-│       ├── ...                   # 共 21 个采购 Skill
-│       └── quality-execution/    # p9 质量执行
-├── .gitignore                    # 保留 !.claude/ 追踪项目级 Skill
-├── LICENSE                       # MIT License
+│       ├── _shared/                  # 跨 Skill 共用协议（context_bridge / input-protocol / output-protocol）
+│       │
+│       ├── target-research/          # c0 综合门诊（调度中枢）
+│       ├── industry-research/        # c1 行业研究
+│       ├── technology-research/      # c2 技术研究
+│       ├── company-research/         # c3 公司研究（每个 Skill 内含 SKILL.md + references/）
+│       ├── product-analyze/          # c5 产品分析
+│       ├── cost-analyze/             # c6 成本认知
+│       ├── quality-analyze/          # c7 质量认知
+│       │
+│       ├── project-management/       # m1 项目管理
+│       ├── risk-management/          # m2 风险管理
+│       ├── supplier-management/      # m3 供应商管理（含 references/industries/ 行业适配参考）
+│       ├── spend-strategy/           # m4 支出战略
+│       ├── payment-finance/          # m5 供应链金融
+│       │
+│       ├── supplier-analyze/         # p1 供应商寻源
+│       ├── p2p-analyze/              # p2 P2P 替代料
+│       ├── demand-analyze/           # p3 需求管理
+│       ├── delivery-track/           # p4 交付追踪
+│       ├── negotiation-supplier/     # p5 供应商谈判
+│       ├── contract-management/      # p6 合同管理
+│       ├── payment-execution/        # p7 财务对账
+│       ├── cost-execution/           # p8 成本执行
+│       └── quality-execution/        # p9 质量执行
+├── .gitignore                        # 保留 !.claude/ 追踪项目级 Skill
+├── LICENSE                           # MIT License
 └── README.md
 ```
 
